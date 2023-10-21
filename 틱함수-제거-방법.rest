@@ -26,17 +26,20 @@
   // Called when the game starts or when spawned
   void AMyActor3::BeginPlay()
   {
-  	// 게임이 시작될때나 월드에 스폰될때
-  	Super::BeginPlay();
-  	
+    // 게임이 시작될때나 월드에 스폰될때
+    Super::BeginPlay();
+
   }
 
   // Called every frame
   void AMyActor3::Tick(float DeltaTime)
   {
-  	// DeltaTime 이전 틱에서 지금까지 걸린 시간
-  
-  	// 매 프레임
-  	//Super::Tick(DeltaTime);
-  
+    // DeltaTime 이전 틱에서 지금까지 걸린 시간
+
+    // 매 프레임
+    //Super::Tick(DeltaTime);
+
   }
+
+
+.. link https://www.youtube.com/watch?v=DkJqLIpSvik&list=PLYQHfkihy4Azzx1b7CiP3Wb5pc7w5uyxx&index=8
