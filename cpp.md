@@ -1,7 +1,13 @@
+# 언리얼 cpp 기본  정보
 
-언리얼 cpp 기본  정보
 
-```
+헤더 파일과 소스 파일
+
+헤더는 클래스 선언, 클래스에 속하는 변수와 함수의 원형을 선언하는 용도
+
+
+소스파일 예시
+```cpp
 // Fill out your copyright notice in the Description page of Project Settings.
 
 
@@ -21,7 +27,7 @@ void AMyActor3::BeginPlay()
 {
 	// 게임이 시작될때나 월드에 스폰될때
 	Super::BeginPlay();
-	
+
 }
 
 // Called every frame
